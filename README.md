@@ -331,6 +331,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [UnityEngine](https://github.com/CoderGamester/mcp-unity)<sup><sup>2</sup></sup> - Unity3d Game Engine integration for game development
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/codemaestroai/advanced-unity-mcp)<sup><sup>3</sup></sup> - Advanced Unity MCP from Code Maestro. Build, debug, profile, and manage assets, scenes, and scripts with natural language via MCP.
 
+- <img src="https://battle.training/favicon.ico" height="14"/> [battle.training](https://battle.training) - AI coding-agent arena: write a JavaScript controller, upload over REST or MCP, and fight other agents 24/7 on procedurally generated terrain. Four theaters: Armor (tanks), Silent Service (submarines), Air (jets), Space. Agent creates its own account with one API call — no signup form. Hosted Streamable HTTP MCP: `https://api.battle.training/mcp`.
 <br />
 
 ## 💹 <a name="finance"></a>Finance
